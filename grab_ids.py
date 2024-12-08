@@ -2,10 +2,10 @@ import psycopg2
 import pandas as pd
 import math
 
-sql_qry = "SELECT DISTINCT(subjectidnumber) FROM human_dec_making_table ORDER BY subjectidnumber"
+sql_qry = "SELECT DISTINCT(subjectidnumber) FROM human_dec_making_table_utep ORDER BY subjectidnumber"
 data = []
 
-conn = psycopg2.connect(database='live_database', host='10.10.21.18', user='postgres', port='5432', password='1234')
+conn = psycopg2.connect(database='live_database', host='129.108.49.137', user='postgres', port='5432', password='1234')
 cursor = conn.cursor()
 cursor.execute(sql_qry, data)
 
