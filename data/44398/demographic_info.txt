@@ -1,0 +1,29 @@
+num_stories: 2
+hunger: 50
+tired: 50
+pain: 50
+stress: 50
+sex: female
+genderid: non-binary
+menstruation: 3weeks
+age: 25-34
+weight: 120-150lbs
+race: black or african american
+ethnicity: hispanic/latino or spanish origin
+relationship_status: widowed
+sexual_orientation: pansexual
+education: junior
+college: science
+major: 
+exercise: < once/week
+exercise_time_min: 10
+exercise_time_max: 10
+caffeine: < once/week
+nicotine: 2-3 times/week
+alcohol: once/week
+vis_media: []
+hobbies: []
+next_story_index: 0
+heart_rate_data: []
+pref_stories: ['Trip']
+story_order: []

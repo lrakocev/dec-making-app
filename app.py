@@ -21,7 +21,7 @@ from datetime import datetime
 import pytz
 import sys
 from configparser import ConfigParser as cfgp
-from eyetracker_lib import EyeTracker
+#from eyetracker_lib import EyeTracker
 from heartrate_lib import HRMonitorThread
 
 app = Flask(__name__, static_folder='static', template_folder='templates')
@@ -51,6 +51,8 @@ def parse_ini(filename='bin/settings.ini',
                 db[key] = literal_eval(value)
             elif value.startswith('['):
                 db[key] = literal_eval(value)
+
+    print("parse ini", db)
             
     return db
 
@@ -104,6 +106,8 @@ def read_dir_tree(rootdir='stories/task_types'):
         # ...then populate the dictionary with 'task type': 'stories
         # in that task type'.
         dir_map.update({key: dirs})
+
+    print("dir map", dir_map)
 
     return dir_map
 
